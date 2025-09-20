@@ -1,0 +1,4 @@
+Hello World!
+This is a test file.
+Counting letters and numbers: 12345
+Special characters: !@#$%^&*()
